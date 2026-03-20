@@ -19,7 +19,7 @@ const envSchema = z.object({
   DB_DATABASE: z.string().optional(),
 
   // API
-  API_NAME: z.string().min(1).default('API Rest Starter 2'),
+  API_NAME: z.string().min(1).default('API Rest Basic'),
   APP_URL: z.string().url().default('http://localhost:3333'),
 
   // Logging

@@ -1,8 +1,8 @@
-# 🚀 API Rest Starter 2
+# 🚀 API Rest Basic
 
 Uma base sólida e moderna para construir APIs com Node.js.
 
-Essa starter foi criada para evitar o retrabalho de sempre configurar tudo do zero.
+Essa API Basic foi criada para evitar o retrabalho de sempre configurar tudo do zero.
 Aqui você já começa com autenticação, validação, documentação e boas práticas prontas.
 
 ---
@@ -12,7 +12,6 @@ Aqui você já começa com autenticação, validação, documentação e boas pr
 - ⚡ Fastify
 - 🧪 Zod (validação)
 - 🗄️ Prisma ORM
-- 🔐 Better Auth
 - 📚 Swagger + Scalar
 - 🧹 ESLint + Prettier
 - 📦 pnpm
@@ -26,7 +25,7 @@ Aqui você já começa com autenticação, validação, documentação e boas pr
 - Padrão de resposta da API
 - Tratamento global de erros
 - Validação de `.env` com Zod
-- Autenticação com Better Auth
+
 - Rotas protegidas
 - Health check da aplicação e banco
 - Documentação automática (Swagger + Scalar)
@@ -70,7 +69,7 @@ pnpm prisma:migrate
 
 ---
 
-### 4. Better Auth
+
 
 Gerar schema do auth:
 
@@ -109,14 +108,10 @@ Após subir o projeto:
 
 ## 🔐 Rotas base
 
-Essa starter já vem com algumas rotas prontas:
+Essa API Basic já vem com algumas rotas prontas:
 
 - `GET /health` → saúde da aplicação
 - `GET /health/db` → saúde do banco
-- `GET /me` → usuário autenticado
-- `GET /system/protected` → rota protegida de exemplo
-
-💡 A rota `/system/protected` é apenas exemplo e pode ser removida sem impacto.
 
 ---
 
@@ -143,8 +138,8 @@ src/
 
 - `DATABASE_URL` → conexão principal com o banco
 - `DB_*` → variáveis auxiliares (Docker/scripts)
-- `BETTER_AUTH_SECRET` → segredo do auth
-- `BETTER_AUTH_URL` → URL base da API
+
+
 
 ⚠️ `DATABASE_URL` é a fonte principal.
 Se usar `DB_*`, mantenha consistência.
@@ -173,7 +168,7 @@ pnpm docker:push
 
 ---
 
-## 🧠 Filosofia da starter
+## 🧠 Filosofia da API Basic
 
 Essa base foi pensada para:
 
@@ -196,6 +191,6 @@ Essa base foi pensada para:
 
 ## 👊 Conclusão
 
-Se você já sofreu configurando API do zero, essa starter é pra você.
+Se você já sofreu configurando API do zero, essa API Basic é pra você.
 
 Agora é só clonar, rodar e começar a construir 🚀
